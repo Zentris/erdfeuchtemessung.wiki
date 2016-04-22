@@ -1,0 +1,8 @@
+## Erdfeuchtmessung
+
+Messverfahren: kapazitiv
+
+
+
+
+ 
