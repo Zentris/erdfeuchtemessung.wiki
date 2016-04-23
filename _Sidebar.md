@@ -1,4 +1,4 @@
-[[Sensoren]]
+Sensoren
   * [[kapazitiv]]  
 
 [[Messwandler]]
