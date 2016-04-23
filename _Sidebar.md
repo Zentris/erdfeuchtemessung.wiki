@@ -1,5 +1,5 @@
-  * [[Sensoren]]
-  
+[[Sensoren]]
+  * [[kapazitiv]]  
 
 [[Messwandler]]
 
