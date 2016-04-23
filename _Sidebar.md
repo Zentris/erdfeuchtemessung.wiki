@@ -1,7 +1,4 @@
 [[Sensoren]]
-
 [[Messwandler]]
-
-Datenbank
-
-WebGui
+[[Datenbank]]
+[[WebGui]]
