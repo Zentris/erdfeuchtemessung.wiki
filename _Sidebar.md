@@ -1,7 +1,7 @@
-#### Sensoren
-  [[kapazitiv]]  
+##### Sensoren
+  * [[kapazitiv]]  
 
-#### Messwandler
+##### Messwandler
 
 
 [[Datenbank]]
