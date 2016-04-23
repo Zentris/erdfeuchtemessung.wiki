@@ -4,7 +4,7 @@
   * [[galvanisch]]
 
 ##### Messwandler
-  * [[ESP8266-01]]
+  * [[ESP8266-01 kapazitiv]]
 
 ##### Datenbank
   * [[MySQL basiert]]
