@@ -1,7 +1,7 @@
 ##### Sensoren
   * [[kapazitiv]]  
   * [[thermisch]]
-  * [[galvanisch]]
+  * [[kalorimetrisch]]
 
 ##### Messwandler
   * [[ESP8266-01 kapazitiv]]
