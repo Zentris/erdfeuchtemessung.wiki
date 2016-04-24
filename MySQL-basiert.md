@@ -9,6 +9,6 @@ Die **Struktur der Datenbank** ist in [[https://github.com/Zentris/erdfeuchtemes
 
 Ich habe die spezifischen IPs und Zugangsdaten aus dem DB-Strukturdump absichtlich nicht entfernt, um einen Eindruck zu geben, was da eingetragen werden muß.
 
-Die Datenbank heißt bei mir (aus 'historischen' Gründen) "******ESPLogger******".
+Die Datenbank heißt bei mir (aus 'historischen' Gründen) "***ESPLogger***".
 Entsprechende Zugangsberechtigungen (lokal/lokales Netzwerk) müssen vor der Verwendung eingerichtet werden.
 
