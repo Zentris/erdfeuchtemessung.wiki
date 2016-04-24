@@ -7,7 +7,7 @@ Zu sehen ist das Gesamtprojekt mit den einzelnen Hotspots:
   3. [[Datenvorverarbeitung + Sender (ESP)]]
 
 2. Datenbereitstellung _(funktionsfähig)_
-  1. [[Datensammler]] _(funktionsfähig)_
+  1. [[https://github.com/Zentris/erdfeuchtemessung/wiki/MySQL-basiert|Datensammler]] _(funktionsfähig)_
   2. [[Datenbank]] _(funktionsfähig)_
 
 3. Datenverwertung
