@@ -14,7 +14,8 @@ Entsprechende Zugangsberechtigungen (lokal/lokales Netzwerk) müssen vor der Ver
 
 Es werden 2 Tabellen angelegt: Eine Administrationstabelle "ESP_Admin" und die eigendliche Datentabelle "ESP_Feuchte".
 
-Die Admintabelle ist vorgesehen, um alle zukünftig anfallenden Steuerdaten aufzunehmen. Aktuelle wird der Messabstand für jeden ESP gespeichert.
+Die Admintabelle ist vorgesehen, um alle zukünftig anfallenden Steuerdaten aufzunehmen. Aktuelle wird der Messabstand für jeden ESP-Sensor gespeichert.
 
 Die Datentabelle ist etwas reichlich ausgelegt, da die ESP's ja verschiedenste Sensoren ankoppeln können. Bisher ist Temperatur, Luft- und Bodenfeuchte vorgesehen, einige zusätzliche Informationen technischer Art kommen hinzu.
 
+Die Spalten **espno** und **espmac** scheinen redundant: ist historisch gewachsen - die Unterscheidung der ESps geschah anfangs per individuell im Quelltext des ESP eingetragene IP, inzwischen wird auf die MAC Addresse umgebaut.
