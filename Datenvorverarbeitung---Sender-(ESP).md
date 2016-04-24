@@ -4,6 +4,7 @@ Als "Kontroller vor Ort" habe ich mich für den ESP8266-01 (ESP) entschieden:
 * sehr klein
 * WLAN eingebaut
 * mit der Arduino-IDE programmierbar
+* sehr billig
 
 @todo: Schaltung folgt
 
