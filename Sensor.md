@@ -17,9 +17,23 @@ Bisher wurden die folgenden Sensortypen untersucht:
 
 > Für **Demonstrationszwecke** und **kurzzeitigem Einsatz** ist dieser Sensortyp **geeignet** (In der Makerszene wird dieser Sensortyp sehr häufig eingesetzt), die elektrochemischen Effekt führen jedoch zu einer s**chlechte Langzeitstabilität und Wiederholgenauigkeit der Messungen**. 
 
-
 ---
 ##### 2. kapazitive Sensoren
+> Ein kapazitiver Sensor stellt einen Kondensator dar, welcher ins Medium (Erde) eingebracht ist.
+
+> Die Erde zusammen mit dem enthaltenen Salzen und dem Wasser stellt das Dielektrikum des Kondensators dar. Die Kapazität C eines Kondensators hängt im Wesentlichen vom verwendeten Dielektrikum und dessen **relativer Permittivität**, der **Elektrodenfläche** A und dem **Abstand** d der Elektroden zueinander ab.
+
+> Die relative Permittivität vom Luft ist ca. 1, Wasser hat ca. 80, feuchte Erde um 40 +/-10. 
+
+> Der Kondensator ist Teil eines Schwingkreises, welcher mit einer von der Kapazität des Kondensators abhängigen Frequenz schwingt. Ändert sich die Feuchte der Erde, so ändert sich die relative Permittivität des Kondensatordielektrikums und somit seine Kapazität und letztendlich die Frequenz des Schwingkreises.
+
+> Die Änderung der Schwingungsfrequenz kann gemessen werden und daraus, nach Kalibrierung, auf den Wassergehalt der Erde geschlossen werden.
+
+> Da die Kondensatorflächen vom Medium und voneinander elektrisch isoliert sein müssen, werden sie je nach Bauform von Isolationsmaterial überzogen (z.B. Lack, Kunststoffe, Glas). Die Eigenschaften (relative Permittivität, Leitfähigkeit) dieser Isolationsmaterialien gehen in die Kondensatorkapazität aufgrund der Nähe zu den Flächen unmittelbar ein und stellen bisher das größte Problem bei der Langszeitstabilität dar.
+
+> Bisher getestet Sensoren und Materialien: siehe [[]]
+
+---
 #####3. kalorimetrische Sensoren
 
 Der Hauptfokus liegt auf dem Sensortyp 2) - kapazitive Sensoren.
