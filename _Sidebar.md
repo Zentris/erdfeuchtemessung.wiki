@@ -10,4 +10,4 @@
   * [[MySQL basiert]]
 
 ##### WebGui
-  * [[Apache basiert]]
+  * [[Apache basiert|https://github.com/Zentris/erdfeuchtemessung/wiki/Darstellung]]
