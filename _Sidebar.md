@@ -4,7 +4,7 @@
   * galvanisch
 
 ##### Messwandler
-  * [[ESP8266-01 kapazitiv]]
+  * [[ESP8266-01 kapazitiv|https://github.com/Zentris/erdfeuchtemessung/wiki/Datenvorverarbeitung---Sender-(ESP)]]
 
 ##### Datenbank
   * [[MySQL basiert]]
