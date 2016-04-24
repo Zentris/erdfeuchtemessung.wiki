@@ -42,4 +42,6 @@ Bisher wurden die folgenden Sensortypen betrachtet:
 
 > Der Vorschlag beruht auf der Idee, per Heizelement (Widerstand) eine bestimmte Energiemenge zuzuführen und die Erwärmung der umliegende Erde zu analysieren (Temperatursensor).
 
-> Diese Art von Sensor wurde von mir noch nicht realisiert. Zuarbeiten sind willkommen! 
+> Es gibt mindestens eine Realisierung: https://sites.google.com/site/mikrocontrollerpicaxe/projekte/messen/bodenfeuchtig-messen
+
+> Diese Art von Sensor wurde von mir noch nicht untersucht, könnte aber gut funktionieren. Zuarbeiten sind willkommen! 
