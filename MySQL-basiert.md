@@ -3,7 +3,7 @@
 Als Datenbank wird eine **MySQL** DB auf einem **RaspberryPi** unter **Debian** verwendet.
 _Die Einrichtung eines RaspberryPi als auch die Installation der Datenbank-SW sind nicht Bestandteil dieser Beschreibung - es gibt ausreichend Anleitungen im Netz._
 
-Andere Datenbanken (SQLight, PostGres) sind natürlich ebenfalls möglich. In diesem Fall muss der DB-Connector in den php-Scripten entprechend angepasst werden.
+Andere Datenbanken (SQLight, PostgreSQL) sind natürlich ebenfalls möglich. In diesem Fall muss der DB-Connector in den php-Scripten entprechend angepasst werden.
 
 Die **Struktur der Datenbank** ist in [[https://github.com/Zentris/erdfeuchtemessung/blob/master/datastore/ESPLogger.sql]] hinterlegt.
 
