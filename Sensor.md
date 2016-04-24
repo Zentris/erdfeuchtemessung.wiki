@@ -29,11 +29,17 @@ Bisher wurden die folgenden Sensortypen untersucht:
 
 > Die Änderung der Schwingungsfrequenz kann gemessen werden und daraus, nach Kalibrierung, auf den Wassergehalt der Erde geschlossen werden.
 
-> Da die Kondensatorflächen vom Medium und voneinander elektrisch isoliert sein müssen, werden sie je nach Bauform von Isolationsmaterial überzogen (z.B. Lack, Kunststoffe, Glas). Die Eigenschaften (relative Permittivität, Leitfähigkeit) dieser Isolationsmaterialien gehen in die Kondensatorkapazität aufgrund der Nähe zu den Flächen unmittelbar ein und stellen bisher das größte Problem bei der Langszeitstabilität dar.
+> Da die Kondensatorflächen vom Medium und voneinander elektrisch isoliert sein müssen, werden sie je nach Bauform von Isolationsmaterial überzogen (z.B. Lack, Kunststoffe, Glas). 
+**Die Eigenschaften (relative Permittivität, Leitfähigkeit) dieser Isolationsmaterialien gehen in die Kondensatorkapazität aufgrund der Nähe zu den Flächen unmittelbar ein und stellen bisher das größte Problem bei der Langszeitstabilität dar.**
 
-> Bisher getestet Sensoren und Materialien: siehe [[]]
+> Bisher getestet Sensoren und Materialien: siehe [[https://github.com/Zentris/erdfeuchtemessung/wiki/kapazitiv]]
 
 ---
 #####3. kalorimetrische Sensoren
+> Aus dem Forum wurde eine weitere Messmethode angeregt, ich habe sie "kalorimetrische" Messung genannt:
 
-Der Hauptfokus liegt auf dem Sensortyp 2) - kapazitive Sensoren.
+> Je mehr Wasser in einer Bodenprobe ist, um so mehr Energie muss ich zuführen, um diese Bodenprobe um einen bestimmten Temperaturbetrag zu erwärmen. 
+
+> Der Vorschlag beruht auf der Idee, per Heizelement (Widerstand) eine bestimmte Energiemenge zuzuführen und die Erwärmung der umliegende Erde zu analysieren (Temperatursensor).
+
+> Diese Art von Sensor wurde von mir noch nicht realisiert. Zuarbeiten sind willkommen! 
