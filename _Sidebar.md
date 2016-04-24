@@ -1,6 +1,6 @@
 ##### Sensoren
   * [[kapazitiv]]  
-  * [[thermisch]]
+  * [[kalorimetrisch]]
   * galvanisch
 
 ##### Messwandler
