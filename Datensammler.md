@@ -5,3 +5,5 @@ Die Übertragung der Messdaten vom Datenerfasser (ESP8266) erfolgt per WLAN übe
 
 Das eigendliche Target-Script (php) ist unter [[https://github.com/Zentris/erdfeuchtemessung/blob/master/webinterface/upd_feuchte.php]] zu sehen.
 
+
+Das Script stellt den aktuellen (funktionstüchtigen) Stand meines REST-IF dar, welches successive weiter entwickelt wird.
