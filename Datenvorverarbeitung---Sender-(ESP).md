@@ -6,8 +6,10 @@ Als "Kontroller vor Ort" habe ich mich für den ESP8266-01 (ESP) entschieden:
 * mit der Arduino-IDE programmierbar
 * sehr billig
 
+##### Schaltung
 @todo: Schaltung folgt
 
+##### Programmablauf
 [[Das auf dem ESP laufende Programm|https://github.com/Zentris/erdfeuchtemessung/blob/master/sensor/ESP8266/ESP_Erdfeuchtesensor.ino]] macht folgendes:
 * Initialisierung der WLAN Schnittstelle
 * Kontakt zum vorgegebenen NTP-Server aufnehmen und die aktuelle Zeit/Datum holen
@@ -22,7 +24,7 @@ Als "Kontroller vor Ort" habe ich mich für den ESP8266-01 (ESP) entschieden:
 * Optional kann der Wert an Cloud-Dienste wie z.B. Thingsspeak versendet werden (Beispiel im Code).
 * Danach wird anhand der Laufzeit der Messung und dem aktuelle Messintervall die noch verbleibende Zeit bis zur  nächsten Messung errechnet und diese Zeit der Chip "schlafen" gelegt.
 
-
+##### Einschränkungen / offene Punkte
 
 
 
