@@ -5,6 +5,7 @@
 
 ##### Messwandler
   * [[ESP8266-01 kapazitiv|https://github.com/Zentris/erdfeuchtemessung/wiki/Datenvorverarbeitung---Sender-(ESP)]]
+  * [[ESP8266-01 kalorimetrisch]]
 
 ##### Datenbank
   * [[MySQL basiert]]
