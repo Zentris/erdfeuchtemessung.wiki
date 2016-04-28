@@ -27,7 +27,7 @@ Als "Kontroller vor Ort" habe ich mich für den ESP8266-01 (ESP) entschieden:
 ##### Einschränkungen / offene Punkte
 * Stromverbrauch: 
 Der ESP8266-01 benötigt (bei 3,3V) im Leerlauf ca. 60-80mA. Ist die WLAN-Sendestufe aktiv, entstehen Stromspitze von über 350mA - auf eine entsprechende C-Blockung der Versorgungsspannung muss geachtet werden.
-* 'über alles' verbraucht der ESP8266-01 somit ca. 0,5Wh. Ein Batterie/Akkubetrieb ist damit nur über wenige Tage möglich. Ich versorge die Schaltung per Kabel mit Strom versorgen (5-24V + stepDown-Wandler)
+* 'über alles' verbraucht der ESP8266-01 somit ca. 0,5Wh. Ein Batterie/Akkubetrieb ist damit nur über wenige Tage möglich. Ich versorge die Schaltung per Kabel mit Strom (5-24V + stepDown-Wandler).
 * Der ESP8266 lässt sich grundsätzlich in einen "deep-Sleep" Modus versetzen, beim -01 Modell ist der für diese Funktion notwendige Pin jedoch nicht auf die Stiftleiste gezogen. Der Pin müsste direkt an den Chip angelötet werden... 
 
 
