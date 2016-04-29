@@ -1,0 +1,1 @@
+![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/ESP8266-01_thermo_1.png)
