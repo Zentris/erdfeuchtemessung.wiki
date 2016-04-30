@@ -15,7 +15,7 @@ Damit man mal sieht, wie das ganze aktuelle reagiert, sende ich die Messdaten zu
 ##### Benjamin
 Der 1. Sensor steckt derzeit in einem Topf mit einer Birkenfeige (Ficus benjamina) - daher der Name :-)
 
-
+![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/IMG_0287_web.JPG)
 
 Der 2. Sensor ist ein (Langzeit-)Experiment, welches das Verhalten eines Sensors in einem Wasserglas aufzeichnet.
 
@@ -23,7 +23,7 @@ Das rudimentäre Script erlaubt interaktiv eine Darstellung der letzten n Werte 
 ##### [[Link ==> Web-View Benjamin's Erdfeuchte|http://bewaesserung.zentris.net/benjamin.php]]
 
 ##### Zur Beachtung bzgl. der Werte: 
-Bei der Messung kam es vor (und wird wieder vorkommen), dass die kontinuierliche Messung unterbrochen wurde (mal hatte ich die Stromversorgung (aus Versehen) abgeschaltet, mal brauchte ich den ESP kurzzeitig für etwas anderes  oder aber ich habe an der Programmierung gearbeitet. 
+Bei der Messung kam es vor (und wird wieder vorkommen), dass die kontinuierliche Messung unterbrochen wurde (mal hatte ich die Stromversorgung (aus Versehen) abgeschaltet, mal brauchte ich den ESP kurzzeitig für etwas anderes  oder aber ich habe an der Programmierung gearbeitet). 
 
-Der Sensor ist jedoch die ganze Zeit im Topf und wird nicht verändert.
+**Der Sensor ist jedoch die ganze Zeit im Topf und wird nicht verändert.**
 
