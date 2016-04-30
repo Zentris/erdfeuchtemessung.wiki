@@ -7,7 +7,7 @@ Als "Kontroller vor Ort" habe ich mich für den ESP8266-01 (ESP) entschieden:
 * sehr billig
 
 ##### Schaltung
-@todo: Schaltung folgt
+![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/ESP8266-01_kapazitiv_1.png)
 
 ##### Programmablauf
 [[Das auf dem ESP laufende Programm|https://github.com/Zentris/erdfeuchtemessung/blob/master/sensor/ESP8266/ESP_Erdfeuchtesensor.ino]] macht folgendes:
