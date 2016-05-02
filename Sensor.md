@@ -19,7 +19,7 @@ Bisher wurden die folgenden Sensortypen betrachtet:
 
 ---
 ##### 2. kapazitive Sensoren
-> Ein kapazitiver Sensor stellt einen Kondensator dar, welcher ins Medium (Erde) eingebracht ist.
+> Ein [kapazitiver Sensor](https://github.com/Zentris/erdfeuchtemessung/wiki/kapazitiv) stellt einen Kondensator dar, welcher ins Medium (Erde) eingebracht ist.
 
 > Die Erde zusammen mit dem enthaltenen Salzen und dem Wasser stellt das Dielektrikum des Kondensators dar. Die Kapazität C eines Kondensators hängt im Wesentlichen vom verwendeten Dielektrikum und dessen **relativer Permittivität**, der **Elektrodenfläche** A und dem **Abstand** d der Elektroden zueinander ab.
 
