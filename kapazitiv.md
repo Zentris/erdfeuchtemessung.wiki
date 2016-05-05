@@ -1,7 +1,9 @@
 ## Kapazitiver Sensor
+Der Kapazitive Sensor besteht aus dem eigendlichen **Kondensator** und der **Schwingschaltung**.
 
-Der Kapazitive Sensor besteht aus dem eigendlichen Kondensator und der Schwingschaltung.
-Zuerst sollen 2 mögliche Schaltungsvorschläge gezeigt werden:
+* **Die Ausführung des Kondensators ist zur Zeit in Entwicklung und auf gesonderte Wiki-Seiten ausgelagert (siehe auch rechte Seitenleiste)**
+
+Die Kondensatoren bilden das frequenzbestimmende Bauelement eine der beiden folgenden Schaltungsvorschläge:
 
 ##### Schaltung 1 "Schmidt-Trigger-Schaltung":
 ![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/SMSchaltungErdfeuchte.png)
