@@ -1,5 +1,7 @@
 ##### Sensoren
   * [[kapazitiv]]  
+    * [[Lackisoliert]]
+    * [[Harzisoliert]]
     * [[Glassensor]]
     * [[Aluminiumoxid]]
     * [[Titan]]
