@@ -1,7 +1,7 @@
 ##### Sensoren
   * [[kapazitiv]]  
     * [[Glassensor]]
-    * [[Aluminiumoxid]
+    * [[Aluminiumoxid]]
     * [[Titan]]
   * [[kalorimetrisch]]
   * galvanisch
