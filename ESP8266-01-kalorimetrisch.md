@@ -8,6 +8,11 @@ Im unteren Teil des Bildes (umstricheltes Rechteck) ist die Sensorbeschaltung zu
 
 Wenn als Schalt-MOSFET ein p-Typ verwendet wird, kann der Lastwiderstand gegen GRN geschaltet werden und es reichen 4 Leitungen zum Sensor (hab derzeit jedoch nur n-Typen, deshalb die etwas suboptimale Ausführung).
 
+**Ergänzung am 07.05.2016**
+
+Der MOSFET wird jetzt über einen Transistor getrieben (Reduzierung der Gate-Umladeströme). Dadurch kehrt sich die Schaltlogik um. Änderungen werden im Code dann entsprechend vorgenommen und vermerkt.
+
+---
 Schaltplan ist (im Original) zu finden unter: https://github.com/Zentris/erdfeuchtemessung/blob/master/media/ESP8266-01_thermo_1.png
 
 ![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/ESP8266-01_thermo_1.png)
