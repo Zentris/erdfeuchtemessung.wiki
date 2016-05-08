@@ -10,7 +10,7 @@ Wenn als Schalt-MOSFET ein p-Typ verwendet wird, kann der Lastwiderstand gegen G
 
 **Ergänzung am 07.05.2016**
 
-Der MOSFET wird jetzt über einen Transistor getrieben (Reduzierung der Gate-Umladeströme). Dadurch kehrt sich die Schaltlogik um. Änderungen werden im Code dann entsprechend vorgenommen und vermerkt.
+Der MOSFET wird jetzt über einen Transistor getrieben (damit der MOSFET voll durchschaltet und die Gate-Umladeströme vom Eingang des ESP ferngehalten werden). Dadurch kehrt sich die Schaltlogik um. Änderungen werden im Code dann entsprechend vorgenommen und vermerkt.
 
 ---
 Schaltplan ist (im Original) zu finden unter: https://github.com/Zentris/erdfeuchtemessung/blob/master/media/ESP8266-01_thermo_1.png
