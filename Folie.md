@@ -1,5 +1,9 @@
 ### Folienisolation
-Bisher wurden die unten aufgeführten Folien getestet:
+Bisher wurden die unten aufgeführten Folien getestet. Der Test verlief immer folgendermassen:
+  * Anfertigung einer Folientasche
+  * Messung der Trockenfrequenz
+  * Einbringen in ein Glas Wasser mit Raumtemperatur
+  * kontinuierliche Messung alle 2-5 Minuten über mindestens 24h
 
 #####Polyetylenfolie
   * Typ: Polyetylenfolientasche aus Haushalts-Tiefkühl-Polyetylenschlauch (Wird zum Einschweißen/Vakuumieren von Tiefkühlprodukten verwendet.
