@@ -7,6 +7,8 @@ Der Test verlief immer folgendermassen:
   * Einbringen in ein Glas Wasser mit Raumtemperatur
   * kontinuierliche Messung alle 2-5 Minuten über mindestens 24h
  
+***
+
 ##### PUR-Lack
   * Typ: PUR - "Bootslack" auf 1-Komponenten Basis
   * 2-fach Beschichtung
@@ -14,6 +16,8 @@ Der Test verlief immer folgendermassen:
   * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz mit ca. 0,02/min
   * auch nach 24h keine Stabilisierung sichtbar, Abbruch, Entnahme aus dem Glas, nach ca. 6h wurde der ursprüngliche Trockenwert wieder erreicht.
   * **Einschätzung**: unbrauchbar
+
+***
 
 ##### Acryl-Lack
   * Typ: wasserverdünnbarer Acryl-Lack, lt. Hersteller wasserfest
