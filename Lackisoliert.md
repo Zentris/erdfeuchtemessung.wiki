@@ -9,7 +9,7 @@ Der Test verlief immer folgendermassen:
  
 ##### PUR-Lack
   * Typ: PUR - "Bootslack" auf 1-Komponenten Basis
-  * 2-fach Beschchichtung
+  * 2-fach Beschichtung
   * Beschichtung verändert den Trockenwert-Frequenzwert ggü. dem unbeschichteten Sensor nur gering (ca. -10%)
   * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz mit ca. 0,02/min
   * auch nach 24h keine Stabilisierung sichtbar, Abbruch, Entnahme aus dem Glas, nach ca. 6h wurde der ursprüngliche Trockenwert wieder erreicht.
