@@ -5,6 +5,8 @@ Bisher wurden die unten aufgeführten Folien getestet. Der Test verlief immer fo
   * Einbringen in ein Glas Wasser mit Raumtemperatur
   * kontinuierliche Messung alle 2-5 Minuten über mindestens 24h
 
+***
+
 #####Polyetylenfolie
   * Typ: Polyetylenfolientasche aus Haushalts-Tiefkühl-Polyetylenschlauch (Wird zum Einschweißen/Vakuumieren von Tiefkühlprodukten verwendet.
   * Anfertigung einer für den Sensor passenden, oben offenen Folientasche: Material wird an den Kanten mit einem heißen Gegenstand (Lötkolben, Bügeleissen auf maximale Stufe) verschweisst. Keine offene Flamme verwenden - Material wellt sich dann und wird unbrauchbar. 
