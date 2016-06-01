@@ -13,7 +13,7 @@ Der Test verlief immer folgendermassen:
   * Typ: PUR - "Bootslack" auf 1-Komponenten Basis
   * 2-fach Beschichtung
   * Beschichtung verändert den Trockenwert-Frequenzwert ggü. dem unbeschichteten Sensor nur gering (ca. -10%)
-  * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz mit ca. 0,02/min
+  * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz mit ca. 0,02kHz/min
   * auch nach 24h keine Stabilisierung sichtbar, Abbruch, Entnahme aus dem Glas, nach ca. 6h wurde der ursprüngliche Trockenwert wieder erreicht.
   * **Einschätzung**: unbrauchbar
 
@@ -23,6 +23,6 @@ Der Test verlief immer folgendermassen:
   * Typ: wasserverdünnbarer Acryl-Lack, lt. Hersteller wasserfest
   * 2-fach Beschichtung
   * Beschichtung verändert den Trockenwert-Frequenzwert ggü. dem unbeschichteten Sensor nur gering (ca. -8%)
-  * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz mit ca. 0,03/min
+  * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz mit ca. 0,03kHz/min
   * auch nach 48h keine Stabilisierung sichtbar, Abbruch, Entnahme aus dem Glas, auch nach 24h wurde der ursprüngliche Trockenwert nicht wieder erreicht.
   * **Einschätzung**: unbrauchbar
