@@ -11,7 +11,7 @@ Bisher wurden die folgenden Sensortypen betrachtet:
 
 > Diese Sensoren arbeiten auf dem Prinzip der Widerstands- bzw. Leitfähigkeitsmessung des Mediums: Die Erde mit dem darin enthaltenen Wasser und den Salzen hat eine um so bessere Leitfähigkeit (geringeren Widerstand), je mehr Wasser sie enthält.
 
-> Dazu werde (mindestens) 2 Elektroden in den Erdboden gegeben der aktuelle Widerstand bestimmt. Die Messung kann mit Gleich- bzw. Wechselstrom (niedriger Frequenz) vorgenommen werden.
+> Dazu werden (mindestens) 2 Elektroden in den Erdboden gegeben, der aktuelle Widerstand bestimmt. Die Messung kann mit Gleich- bzw. Wechselstrom (niedriger Frequenz) vorgenommen werden.
 
 > Der fließende Strom führt an der Oberfläche der Elektroden zu elektrochemischen Reaktionen mit dem Wasser und den in in der Erde enthaltenen Salzen. Elektroden aus relativ _unedlen_ (im Sinne der elektrochchemischen Spannungsreihe) Metallen lösen sich mit der Zeit auf bzw. bilden Salzkrusten an ihren Oberfläche. Edlere Metalle und Materialien (z.B. Elektroden aus Graphit) erfahren mit der Zeit eine Passivierung (Bildung einer isolierende Grenzschicht). 
 
