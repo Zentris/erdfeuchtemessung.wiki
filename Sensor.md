@@ -15,13 +15,13 @@ Bisher wurden die folgenden Sensortypen betrachtet:
 
 > Der fließende Strom führt an der Oberfläche der Elektroden zu elektrochemischen Reaktionen mit dem Wasser und den in in der Erde enthaltenen Salzen. Elektroden aus relativ _unedlen_ (im Sinne der elektrochemischen Spannungsreihe) Metallen lösen sich mit der Zeit auf bzw. bilden Salzkrusten an ihren Oberfläche. Edlere Metalle und Materialien (z.B. Elektroden aus Graphit) erfahren mit der Zeit eine Passivierung (Bildung einer isolierenden Grenzschicht). 
 
-> Für **Demonstrationszwecke** und **kurzzeitigem Einsatz** ist dieser Sensortyp **geeignet** (In der Makerszene wird dieser Sensortyp sehr häufig eingesetzt), die elektrochemischen Effekte führen jedoch zu einer s**chlechten Langzeitstabilität und Wiederholgenauigkeit der Messungen**. 
+> Für **Demonstrationszwecke** und **kurzzeitigem Einsatz** ist dieser Sensortyp **geeignet** (In der Makerszene wird dieser Sensortyp sehr häufig eingesetzt), die elektrochemischen Effekte führen jedoch zu einer **schlechten Langzeitstabilität und Wiederholgenauigkeit der Messungen**. 
 
 ---
 ##### 2. kapazitive Sensoren
 > Ein [kapazitiver Sensor](https://github.com/Zentris/erdfeuchtemessung/wiki/kapazitiv) stellt einen Kondensator dar, welcher ins Medium (Erde) eingebracht ist.
 
-> Die Erde zusammen mit dem enthaltenen Salzen und dem Wasser stellt das Dielektrikum des Kondensators dar. Die Kapazität C eines Kondensators hängt im Wesentlichen vom verwendeten Dielektrikum und dessen **relativer Permittivität**, der **Elektrodenfläche** A und dem **Abstand** d der Elektroden zueinander ab.
+> Die Erde zusammen mit den enthaltenen Salzen und dem Wasser stellt das Dielektrikum des Kondensators dar. Die Kapazität C eines Kondensators hängt im Wesentlichen vom verwendeten Dielektrikum und dessen **relativer Permittivität**, der **Elektrodenfläche** A und dem **Abstand** d der Elektroden zueinander ab.
 
 > Die relative Permittivität vom Luft ist ca. 1, Wasser hat ca. 80, feuchte Erde um 40 +/-10. 
 
