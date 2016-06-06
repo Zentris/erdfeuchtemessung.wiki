@@ -13,6 +13,6 @@ Die Grundschaltung aus dem Giess-o-mat schwingt mit etwa 350kHz, was für den ES
  
 
 ####Schaltung mit einem NE555
-Ich selbst habe keinen Qszillator mit einem NE555 aufgebaut, hier [[Schaltung und Dimensionierung|http://www.kreatives-chaos.com/artikel/ne555-grundschaltungen]] kann die Schaltung und die Dimensionierung entnommen werden.
+Ich selbst habe keinen Qszillator mit einem NE555 aufgebaut, hier kann die [[Schaltung und Dimensionierung|http://www.kreatives-chaos.com/artikel/ne555-grundschaltungen]] entnommen werden.
 
 Ich würde von einer Kapazität des Messkondensators von 10..100pF ausgehen, die (Trocken-)Frequenz sollte (wenn ein ESP8266 als Messrechner eingesetzt wird so wie hier beschrieben) bei max. 125kHz liegen. 
