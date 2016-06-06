@@ -12,9 +12,9 @@ Ich habe die spezifischen IPs und Zugangsdaten aus dem DB-Strukturdump absichtli
 Die Datenbank heißt bei mir (aus 'historischen' Gründen) "***ESPLogger***".
 Entsprechende Zugangsberechtigungen (lokal/lokales Netzwerk) müssen vor der Verwendung eingerichtet werden.
 
-Es werden 2 Tabellen angelegt: Eine Administrationstabelle "ESP_Admin" und die eigendliche Datentabelle "ESP_Feuchte".
+Es werden 2 Tabellen angelegt: Eine Administrationstabelle "ESP_Admin" und die eigentliche Datentabelle "ESP_Feuchte".
 
-Die Admintabelle ist vorgesehen, um alle zukünftig anfallenden Steuerdaten aufzunehmen. Aktuelle wird der Messabstand für jeden ESP-Sensor gespeichert.
+Die Admintabelle ist vorgesehen, um alle zukünftig anfallenden Steuerdaten aufzunehmen. Aktuell wird der Messabstand für jeden ESP-Sensor gespeichert.
 
 Die Datentabelle ist etwas reichlich ausgelegt, da die ESP's ja verschiedenste Sensoren ankoppeln können. Bisher ist Temperatur, Luft- und Bodenfeuchte vorgesehen, einige zusätzliche Informationen technischer Art kommen hinzu.
 
