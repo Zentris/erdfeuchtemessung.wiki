@@ -13,9 +13,9 @@ Bisher wurden die folgenden Sensortypen betrachtet:
 
 > Dazu werden (mindestens) 2 Elektroden in den Erdboden gegeben, der aktuelle Widerstand bestimmt. Die Messung kann mit Gleich- bzw. Wechselstrom (niedriger Frequenz) vorgenommen werden.
 
-> Der fließende Strom führt an der Oberfläche der Elektroden zu elektrochemischen Reaktionen mit dem Wasser und den in in der Erde enthaltenen Salzen. Elektroden aus relativ _unedlen_ (im Sinne der elektrochemischen Spannungsreihe) Metallen lösen sich mit der Zeit auf bzw. bilden Salzkrusten an ihren Oberfläche. Edlere Metalle und Materialien (z.B. Elektroden aus Graphit) erfahren mit der Zeit eine Passivierung (Bildung einer isolierende Grenzschicht). 
+> Der fließende Strom führt an der Oberfläche der Elektroden zu elektrochemischen Reaktionen mit dem Wasser und den in in der Erde enthaltenen Salzen. Elektroden aus relativ _unedlen_ (im Sinne der elektrochemischen Spannungsreihe) Metallen lösen sich mit der Zeit auf bzw. bilden Salzkrusten an ihren Oberfläche. Edlere Metalle und Materialien (z.B. Elektroden aus Graphit) erfahren mit der Zeit eine Passivierung (Bildung einer isolierenden Grenzschicht). 
 
-> Für **Demonstrationszwecke** und **kurzzeitigem Einsatz** ist dieser Sensortyp **geeignet** (In der Makerszene wird dieser Sensortyp sehr häufig eingesetzt), die elektrochemischen Effekt führen jedoch zu einer s**chlechte Langzeitstabilität und Wiederholgenauigkeit der Messungen**. 
+> Für **Demonstrationszwecke** und **kurzzeitigem Einsatz** ist dieser Sensortyp **geeignet** (In der Makerszene wird dieser Sensortyp sehr häufig eingesetzt), die elektrochemischen Effekte führen jedoch zu einer s**chlechten Langzeitstabilität und Wiederholgenauigkeit der Messungen**. 
 
 ---
 ##### 2. kapazitive Sensoren
