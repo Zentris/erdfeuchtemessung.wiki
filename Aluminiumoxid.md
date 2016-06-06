@@ -1,5 +1,5 @@
 ### Sensor aus Aluminium mit Aluminiumoxidschicht als Isolator
-Die Idee ist, Metall(e) zu verwenden, welche eine Isolationsschicht (Passivierung) aufbaut, derzeit ist Aluminium in der Diskussion. 
+Die Idee ist, Metall(e) zu verwenden, welches eine Isolationsschicht (Passivierung) aufbaut, derzeit ist Aluminium in der Diskussion. 
 
 Aluminium oxydiert an der Luft und bildet eine AlO2-Schicht aus. Diese Schicht ist relativ dünn (wenige nm) und lässt sich leicht mechanisch beschädigen.
 
