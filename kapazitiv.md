@@ -8,7 +8,7 @@ Die Kondensatoren bilden das frequenzbestimmende Bauelement eine der beiden folg
 ##### Schaltung 1 "Schmidt-Trigger-Schaltung":
 ![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/SMSchaltungErdfeuchte.png)
 
-Dieser Sensor besteht aus 3 hintereinander geschalteten Schmitt-Triggern, welche mit einem Kondensator, welcher als Messkondensator ausgeführt ist, rückgekoppelt ist. Wichtig dabei ist (falls ihr andere Schmitt-Trigger ICs einsetzt), dass diese **invertierend **arbeiten müssen, nur so funktioniert die Schaltung.
+Dieser Sensor besteht aus 3 hintereinander geschalteten Schmitt-Triggern, welche mit einem Kondensator, welcher als Messkondensator ausgeführt ist, rückgekoppelt ist. Wichtig dabei ist (falls ihr andere Schmitt-Trigger ICs einsetzt), dass diese **invertierend** arbeiten müssen, nur so funktioniert die Schaltung.
 
 Die Schwingfrequenz (Rechteck mit einem Tastverhältnis von ca. 50%) bestimmend ist die Kapazität des Messkondensators und der Widerstand R2. 
 Der Widerstand R1 dient nur dem Schutz das Gatters vor Kurzschluss.
