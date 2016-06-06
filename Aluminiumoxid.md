@@ -1,9 +1,9 @@
 ### Sensor aus Aluminium mit Aluminiumoxidschicht als Isolator
-Die Idee ist, Metall(e) zu verwenden, welches eine Isolationsschicht (Passivierung) aufbaut, derzeit ist Aluminium in der Diskussion. 
+Die Idee ist, Metalle zu verwenden, welche eine Isolationsschicht (Passivierung) aufbauen: Derzeit ist Aluminium in der Diskussion. 
 
 Aluminium oxydiert an der Luft und bildet eine AlO2-Schicht aus. Diese Schicht ist relativ dünn (wenige nm) und lässt sich leicht mechanisch beschädigen.
 
-Mit Hilfe des sog. [ELOXAL-Verfahrens](https://de.wikipedia.org/wiki/Eloxal-Verfahren) kann man mechanisch widerstandsfähige AlO2-Schichten aufbringen, welche auch ein Einbringen in den Erdboden durch Einstecken überstehen sollten.
+Mit Hilfe des sog. [ELOXAL-Verfahrens](https://de.wikipedia.org/wiki/Eloxal-Verfahren) kann man mechanisch widerstandsfähige AlO2-Schichten erzeugen, welche auch ein Einbringen in den Erdboden durch Einstecken überstehen sollten.
 
 **Aktuell**:
   * Anfertigung eines Sensors steht noch aus. 
