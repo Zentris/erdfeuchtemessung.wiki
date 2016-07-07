@@ -30,7 +30,7 @@ Bisher wurden die folgenden Sensortypen betrachtet:
 > Die Änderung der Schwingungsfrequenz kann gemessen werden und daraus, nach Kalibrierung, auf den Wassergehalt der Erde geschlossen werden.
 
 > Da die Kondensatorflächen vom Medium und voneinander elektrisch isoliert sein müssen, werden sie je nach Bauform von Isolationsmaterial überzogen (z.B. Lack, Kunststoffe, Glas). 
-**Die Eigenschaften (relative Permittivität, Leitfähigkeit) dieser Isolationsmaterialien gehen in die Kondensatorkapazität aufgrund der Nähe zu den Flächen unmittelbar ein und stellen bisher das größte Problem bei der Langszeitstabilität dar.**
+**Die Eigenschaften (relative Permittivität, Leitfähigkeit) dieser Isolationsmaterialien gehen in die Kondensatorkapazität aufgrund der Nähe zu den Flächen unmittelbar ein und stellen bisher das größte Problem bei der Langzeitstabilität dar.**
 
 > Derzeit werden verschiedene Bauformen und Isolationsstoffe untersucht, näheres ist im RaspBerry-Forum (siehe auch Links auf der Home-Seite dieses Wiki's) nachlesbar und wird hier regelmäßig dokumentiert unter dem Link  [[https://github.com/Zentris/erdfeuchtemessung/wiki/kapazitiv]].
 
