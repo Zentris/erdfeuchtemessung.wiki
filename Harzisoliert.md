@@ -9,4 +9,5 @@ Hierunter ist zu verstehen, dass die Kondensatorfläche mit Polyester- oder Epox
 @todo
 
 ##### Schmelzklebstoff
-@todo
+Einfach zu verarbeiten, billig und leider nicht verwendbar.
+Das Harz (?) zeigt deutliche Wasserdiffusionsneigung.
