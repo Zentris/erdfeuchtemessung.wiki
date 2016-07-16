@@ -12,4 +12,5 @@ Hierunter ist zu verstehen, dass die Kondensatorfläche mit Polyester- oder Epox
 * Einfach zu verarbeiten, 
 * Billig 
 * **Leider nicht verwendbar**
-Das Harz (?) zeigt deutliche Wasserdiffusionsneigung.
+
+Das Material zeigt deutliche Wasserdiffusionsneigung.
