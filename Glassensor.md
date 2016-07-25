@@ -15,7 +15,7 @@ __Bisher gibt es 3 Konzepte:__ <br>
 
 ***
 
-#####Einschmelzen
+###Einschmelzen
 Einschmelzen der Elektroden erfordert besondere Glassorten:
 Nach Recherche und mehreren Unterhaltungen mit Glas-Apparatebauer aus dem Berliner TU/TH Umfeld ist die Kombination von Glas und Metall aufgrund der sehr unterschiedlichen Wärmeausdehnungskoeffizienten kritisch.
 Im Glasapparatebau werden besondere Glassorten und oft Wolfram-Metalle kombiniert. 
