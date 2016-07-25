@@ -1,4 +1,4 @@
-## "Glassensor"
+##Glassensor
 
 Glas ist ein wasser-diffusionsfestes Material.<br>
 Unter "Glassensoren" sind Sensoren zu verstehen, bei denen die Kondensatorflächen mit Glas ummantelt sind.
@@ -10,12 +10,12 @@ __Bisher gibt es 3 Konzepte:__ <br>
 
 ***
 
-### Reagenzglas
+###Reagenzglas
 @todo
 
 ***
 
-##### Einschmelzen
+#####Einschmelzen
 Einschmelzen der Elektroden erfordert besondere Glassorten:
 Nach Recherche und mehreren Unterhaltungen mit Glas-Apparatebauer aus dem Berliner TU/TH Umfeld ist die Kombination von Glas und Metall aufgrund der sehr unterschiedlichen Wärmeausdehnungskoeffizienten kritisch.
 Im Glasapparatebau werden besondere Glassorten und oft Wolfram-Metalle kombiniert. 
@@ -27,7 +27,7 @@ _Diese Variante wird derzeit nicht weiter verfolgt._
 
 ***
 
-### Einhausen (Glasplatten)
+###Einhausen (Glasplatten)
 Hiermit ist der Verbringen der Elektroden zwischen zwei plane, parallel übereinander liegende Glasplatten zu verstehen.
 
 Er wurden erste Versuche gemacht: Als Glasplatten kam zugeschnittenes Fensterglas bzw. Bilderrahmenglas zum Einsatz. Als Elektroden wurden je zwei Kupferbänder (mit herausgeführten Anschlussleitungen) parallel auf eine der beiden Glasplatten nebeneinander angeordnet und dann mit der zweiten Glasplatte abgedeckt. 
