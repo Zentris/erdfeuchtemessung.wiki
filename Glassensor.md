@@ -45,7 +45,7 @@ _Diese Variante wird derzeit nicht weiter verfolgt._
 ###Einhausen (Glasplatten)
 Hiermit ist der Verbringen der Elektroden zwischen zwei plane, parallel übereinander liegende Glasplatten zu verstehen.
 
-Er wurden erste Versuche gemacht: Als Glasplatten kam zugeschnittenes Fensterglas bzw. Bilderrahmenglas zum Einsatz. Als Elektroden wurden je zwei Kupferbänder (mit herausgeführten Anschlussleitungen) parallel auf eine der beiden Glasplatten nebeneinander angeordnet und dann mit der zweiten Glasplatte abgedeckt. 
+Es wurden erste Versuche durchgeführt: Als Glasplatten kam zugeschnittenes Fensterglas bzw. Bilderrahmenglas zum Einsatz. Als Elektroden wurden je zwei Kupferbänder (mit herausgeführten Anschlussleitungen) parallel auf eine der beiden Glasplatten nebeneinander angeordnet und dann mit der zweiten Glasplatte abgedeckt. 
 Zuvor wurde der gesamte Rand der unteren Glasplatte mit einem Kleber (siehe weiter unten) versehen.
 
 Als Kleber kam (1) **Sanitär-Silikon** und (2) **Schmelzklebstoff** zum Einsatz.
