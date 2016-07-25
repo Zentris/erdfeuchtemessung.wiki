@@ -5,8 +5,8 @@ Unter "Glassensoren" sind Sensoren zu verstehen, bei denen die Kondensatorfläch
 
 __Bisher gibt es 3 Konzepte:__ <br>
 (1) [Reagenzglas](#Reagenzglas)<br>
-(2) Einschmelzen<br> 
-(3) Einhausen mit Glasplatten und verschließen der Ränder mit einem Klebmittel.<br>
+(2) [Einschmelzen](#Einschmelzen)<br> 
+(3) [Einhausen mit Glasplatten und verschließen der Ränder mit einem Klebmittel](#Einhausen (Glasplatten))<br>
 
 ***
 
