@@ -56,6 +56,7 @@ Ergebniss:
   * Verarbeitung relativ einfach (Das Silikon benötig mindestens 2 Tage zum kompletten Vernetzen, da der zum Vernetzen notwendige Luftsauerstoff/Feuchte nur durch den sehr schmalen Spalt eindringen kann)
   * aktuell (noch) keine Langzeiterfahrungen
   * **Einschätzung**: Sehr gute Stabilität der Messwerte, Einsatz erscheint möglich.
+![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/IMG_0234_wiki.JPG)
 
 ####(2): **Schmelzklebstoff**
   * Verarbeitung etwas aufwendig (die Glasplatten sollten auf ca. 80-100°C vorgeheizt werden, damit der Schmelzklebstoff eine gute und wasserdichte Verbindung eingeht)
