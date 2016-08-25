@@ -22,7 +22,7 @@ Mit R2=100kOhm und einem C von ca. 20pF wird eine Frequenz von ca. 350kHz erreic
 ### Schaltung 2 "NE555 - Schaltung"
 ![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/NE555-ASM.png)
 
-Das Bild zeigt die Grundschaltung des NE 555 als  astabilen (MMV). 
+Das Bild zeigt die Grundschaltung des NE 555 als astabilen Multivibrator. 
 
 Als Messkondensator dient wieder C1.
 
