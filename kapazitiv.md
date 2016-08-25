@@ -15,6 +15,10 @@ Der Widerstand R1 dient nur dem Schutz das Gatters vor Kurzschluss.
 
 Mit R2=100kOhm und einem C von ca. 20pF wird eine Frequenz von ca. 350kHz erreicht.
 
+**Es wird inzwischen ein Bausatz ("Giess-o-mat") mit dieser Schaltung im folgenden Shop (http://www.ramser-elektro.at/shop/bausaetze-und-platinen/giess-o-mat-sensor-bausatz/) angeboten, mit dem man erste Versuche machen kann.**
+
+***
+
 ##### Schaltung 2 "NE555 - Schaltung"
 ![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/NE555-ASM.png)
 
