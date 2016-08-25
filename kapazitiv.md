@@ -5,7 +5,7 @@ Der Kapazitive Sensor besteht aus dem eigendlichen **Kondensator** und der **Sch
 
 Die Kondensatoren bilden das frequenzbestimmende Bauelement eine der beiden folgenden Schaltungsvorschläge:
 
-##### Schaltung 1 "Schmidt-Trigger-Schaltung":
+### Schaltung 1 "Schmidt-Trigger-Schaltung":
 ![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/SMSchaltungErdfeuchte.png)
 
 Dieser Sensor besteht aus 3 hintereinander geschalteten Schmitt-Triggern, welche mit einem Kondensator, welcher als Messkondensator ausgeführt ist, rückgekoppelt ist. Wichtig dabei ist (falls ihr andere Schmitt-Trigger ICs einsetzt), dass diese **invertierend** arbeiten müssen, nur so funktioniert die Schaltung.
@@ -19,7 +19,7 @@ Mit R2=100kOhm und einem C von ca. 20pF wird eine Frequenz von ca. 350kHz erreic
 
 ***
 
-##### Schaltung 2 "NE555 - Schaltung"
+### Schaltung 2 "NE555 - Schaltung"
 ![](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/NE555-ASM.png)
 
 Das Bild zeigt die Grundschaltung des NE 555 als  astabilen (MMV). 
