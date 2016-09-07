@@ -9,7 +9,7 @@ Zum Einsatz kommen derzeit 2 verschiedene Ansätze:
 
 Es werden rückgekoppelte Schmitt-Trigger verwendet (SMD-Baustein), dessen frequenzbestimmende Bauteile der Kondensator selbst (grüne Flächen) und der Widerstand R2 (hier 100k) sind.
 
-Die Grundschaltung aus dem Giess-o-mat schwingt mit etwa 350kHz, was für den ESP8266 zu viel ist. Eine Erhöhung von R2 auf ca. 330k lässt die Frequenz auf 80-120kHz fallen.
+Die Grundschaltung aus dem Giess-o-mat schwingt mit etwa 350kHz, was für den ESP8266 zu viel ist (Absturz/Core dump). Eine Erhöhung von R2 auf ca. 330k lässt die Frequenz auf 80-120kHz (Sensor/Sensorbeschichtunsabhängig) fallen. Noch besser (zumindest in der Erprobungsphase) ist der Einsatz eines SMD-Einstellpotentiometer, womit man eine "Trockenfrequenz" von ca. 100kHz einstellt.
  
 
 ####Schaltung mit einem NE555
