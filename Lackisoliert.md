@@ -8,6 +8,16 @@ Der Test verlief immer folgendermassen:
   * kontinuierliche Messung alle 2-5 Minuten über mindestens 24h
  
 ***
+##### Plastik 70 (Conrad)
+  * Typ: Spray, Lackbasis ungeklärt
+  * 2-fach Beschichtung
+  * Beschichtung verändert den Trockenwert-Frequenzwert ggü. dem unbeschichteten Sensor nur gering (ca. -5%)
+  * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz
+  * Nach 36h Abfall der Frequenz um > 16% gegenüber dem Startwert unmittelbar nach eintauchen in das Wasser
+  * **1. Einschätzung**: unbrauchbar
+(In verschiedenen Foren wird dieser Lack empfohlen und von den Usern gelobt. Der "pure-Wasser" Test zeigt jedoch, dass der Lack Wasser einlagert (Diffusion) und somit nicht geeignet erscheint. Ich werde jedoch dennoch einen realen Erdtest machen (Test in der Erde eines Blumentopfes).
+... Fortsetzung folgt...  
+
 
 ##### PUR-Lack
   * Typ: PUR - "Bootslack" auf 1-Komponenten Basis
