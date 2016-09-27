@@ -9,7 +9,7 @@ Der Test verlief immer folgendermassen:
  
 ***
 ##### Plastik 70 (Conrad)
-  * Typ: Spray, Lackbasis ungeklärt
+  * Typ: Spray, Lackbasis Acrylharz
   * 2-fach Beschichtung
   * Beschichtung verändert den Trockenwert-Frequenzwert ggü. dem unbeschichteten Sensor nur gering (ca. -5%)
   * Nach Eintauchen in Wasser kontinuierlicher Abfall der Frequenz
