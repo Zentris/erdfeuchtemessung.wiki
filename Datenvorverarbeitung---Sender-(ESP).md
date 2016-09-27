@@ -21,7 +21,7 @@ Als "Kontroller vor Ort" habe ich mich für den ESP8266-01 (ESP) entschieden:
 * Nach der Messung wird die Liste sortiert und der Durchschnitt über die "mittleren" 5 Werte gebildet (kombinierte Median/Mittelwertberechnung).
 * Der erhaltenen Wert stellt den Endmesswert dar, dieser wird nun per HTTP-GET-Request an den Datensammler gesendet.
 * Der Returnwert des Get-Requests wird ausgewertet: Enthält er ein bestimmtes Token, so wird der damit getaggte Wert (in ms) als nächstes Messintervall interpretiert.
-* Optional kann der Wert an Cloud-Dienste wie z.B. Thingsspeak versendet werden (Beispiel im Code).
+* Optional kann der Wert an Cloud-Dienste wie z.B. Thingspeak versendet werden (Beispiel im Code).
 * Danach wird anhand der Laufzeit der Messung und dem aktuelle Messintervall die noch verbleibende Zeit bis zur  nächsten Messung errechnet und diese Zeit der Chip "schlafen" gelegt.
 
 ##### Einschränkungen / offene Punkte
