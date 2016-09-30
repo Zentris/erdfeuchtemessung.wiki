@@ -18,4 +18,6 @@ Die Admintabelle ist vorgesehen, um alle zukünftig anfallenden Steuerdaten aufz
 
 Die Datentabelle ist etwas reichlich ausgelegt, da die ESP's ja verschiedenste Sensoren ankoppeln können. Bisher ist Temperatur, Luft- und Bodenfeuchte vorgesehen, einige zusätzliche Informationen technischer Art kommen hinzu.
 
-Die Spalten **espno** und **espmac** scheinen redundant: ist historisch gewachsen - die Unterscheidung der ESps geschah anfangs per individuell im Quelltext des ESP eingetragene IP, inzwischen wird auf die MAC Addresse umgebaut.
+Die Spalten **espno** und **espmac** scheinen redundant: ist historisch gewachsen - die Unterscheidung der ESPs geschah anfangs per individuell im Quelltext des ESP eingetragene IP, inzwischen ist auf die ESP-spezifische MAC Adresse umgebaut, so dass jeder einzelne ESP unterschieden werden kann.
+
+Da an einem ESP verschiedene Sensoren angekoppelt werden konnen (unterschiedliche GPIOs), wird der Einfachheit halber die verwendete GPIO ebenfalls übertragen und in der DB gespeichert. 
