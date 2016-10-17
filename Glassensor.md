@@ -16,8 +16,9 @@ Der "Reagenzglassensor" wurde aus der Idee eines billigen, robusten und durch da
 Handelsübliche Reagenzgläser bestehen aus Borsilikatglas unterschiedlicher Längen (üblich 10-15-18cm) und unterschiedlichen Durchmessern.
 Reagenzgläser aus Plastik **sind nicht geeignet**.
 
-#####Aufbau (noch im Test)
-@todo: Bild /Skizze folgen
+####Aufbau (noch im Test)
+Aktuell wird ein neuartiger Sensor getestet, ich habe ihn "Dipol-Sensor" getauft:
+
 Zwei Elektroden innerhalb des Reagenzglases werden so angeordnet, dass das elektrische Feld möglichst großflächig den Erdboden durchströmen muss. 
 
 Das wird dadurch erreicht, dass zwei Metall(Hohl)Zylinder mit geringfügig kleinerem Durchmesser als der Innendurchmesser des verwendeten Reagenzglases als Elektroden verwendet werden. Diese befinden sich ober- und unterhalb des HF-Generators, der etwa mittig (halbe Höhe) im Reagenzglas montiert ist.
@@ -25,6 +26,8 @@ Das wird dadurch erreicht, dass zwei Metall(Hohl)Zylinder mit geringfügig klein
 Die 3-polige Zuleitung wird durch den oberen Zylinder und dann durch eine Abdichtung nach außen geleitet.
 
 Zur Erhöhung der mechanischen Stabilität kann das Reagenzglas z.B. mit Epoxid- oder Polyesterharz verfüllt werden.  
+
+![capacitiv sensor as dipol   ](https://github.com/Zentris/erdfeuchtemessung/blob/master/media/IMG_0575.JPG)
 
 Dieser Sensortyp ist aktuell im Aufbau - Ergebnisse asap.
 
